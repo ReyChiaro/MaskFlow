@@ -1,6 +1,6 @@
 <img src="assets/readme/maskflow-header.svg" width="100%" alt="MaskFlow" />
 
-# 🌊 MaskFlow: Precise, Consistent and Seamless Regional Image Editing
+<h1 align="center"> 🌊 MaskFlow: Precise, Consistent and Seamless Regional Image Editing </h1>
 
 <p align="center">
   <a href="https://reychiaro.github.io/MaskFlow"><img src="https://img.shields.io/badge/Project_Page-7C3AED?logo=googlechrome&amp;logoColor=white" alt="Project Page" /></a>
@@ -10,6 +10,8 @@
   <a href="https://huggingface.co/datasets/ReyChiaro/MaskEdit-10k"><img src="https://img.shields.io/badge/Hugging_Face-Dataset-EFD046?logo=huggingface&amp;logoColor=white" alt="Hugging Face Dataset" /></a>
   <a href="https://github.com/ModelTC/LightX2V"><img src="https://img.shields.io/badge/LightX2V-Demo-67A7E8?logo=github&amp;logoColor=white" alt="LightX2V Demo" /></a>
 </p>
+
+<center> Accepted by ICLR27 </center>
 
 > ## Overview
 > 🌊 <u>**Models**</u>: This repository is the official implementation for paper "MaskFlow: Precise, Consistent and Seamless Regional Image Editing", including:
